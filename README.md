@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=MS+in+Cybersecurity+%40+Northeastern+University;AI+Security+Intern+%7C+Red+Teamer;Building+Automated+LLM+Sandboxes;Engineering+Zero-Trust+Architectures" alt="Typing SVG" />
 </p>
 
-<p align="center"> <a href="https://twitter.com/pranav_walgude" target="blank"><img src="https://img.shields.io/twitter/follow/pranav_walgude?logo=twitter&style=for-the-badge&color=black" alt="pranav_walgude" /></a> </p>
+<p align="center"> <a href="https://www.linkedin.com/in/pranav-walgude-75ba761ba" target="blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&color=black" alt="LinkedIn" /></a> </p>
 
 <br>
 
@@ -49,6 +49,5 @@
 ### 🔗 Establish Connection
 <p align="left">
 <a href="https://www.linkedin.com/in/pranav-walgude-75ba761ba" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://twitter.com/pranav_walgude" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a>
 <a href="https://dev.to/pranav0718" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="Dev.to" height="30" width="40" /></a>
 </p>
