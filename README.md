@@ -5,7 +5,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=MS+in+Cybersecurity+%40+Northeastern+University;AI+Security+Intern+%7C+Red+Teamer;Building+Automated+LLM+Sandboxes;Engineering+Zero-Trust+Architectures" alt="Typing SVG" />
 </p>
 
-<p align="center"> <a href="https://www.linkedin.com/in/pranav-walgude-75ba761ba" target="blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&color=black" alt="LinkedIn" /></a> </p>
+<p align="center"> <a href="https://www.linkedin.com/in/pranav-walgude-cc-75ba761ba/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&color=black" alt="LinkedIn" /></a> </p>
 
 <br>
 
