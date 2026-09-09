@@ -1,22 +1,54 @@
-<h1 align="center">こんにちは 👋, I'm Pranav Walgude</h1>
-<h3 align="center">A passionate computer science student trying to figure out stuff!!!!</h3>
-<img align="right" alt="coding" width ="300" src="https://qphs.fs.quoracdn.net/main-qimg-3bd139022dfbf3b91ec200318cc13148"
+<h1 align="center"><code>sudo su - pranav_walgude</code></h1>
+<h3 align="center">Cybersecurity Researcher | AI Security & LLM Red-Teaming</h3>
 
-<p align="left"> <a href="https://twitter.com/pranav_walgude" target="blank"><img src="https://img.shields.io/twitter/follow/pranav_walgude?logo=twitter&style=for-the-badge" alt="pranav_walgude" /></a> </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/pranav0718" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="pranav0718" height="30" width="40" /></a>
-<a href="https://twitter.com/pranav_walgude" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="pranav_walgude" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/pranav-walgude-75ba761ba?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base_contact_details%3br86%2fsmerrwemizcjuoi4%2ba%3d%3d" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/pranav-walgude-75ba761ba?lipi=urn%3ali%3apage%3ad_flagship3_profile_view_base_contact_details%3br86%2fsmerrwemizcjuoi4%2ba%3d%3d" height="30" width="40" /></a>
-<a href="https://fb.com/pranav walgude" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="pranav walgude" height="30" width="40" /></a>
-<a href="https://instagram.com/pranav_07_18" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="pranav_07_18" height="30" width="40" /></a>
-<a href="https://discord.gg/#4935" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="#4935" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=MS+in+Cybersecurity+%40+Northeastern+University;AI+Security+Intern+%7C+Red+Teamer;Building+Automated+LLM+Sandboxes;Engineering+Zero-Trust+Architectures" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="center"> <a href="https://twitter.com/pranav_walgude" target="blank"><img src="https://img.shields.io/twitter/follow/pranav_walgude?logo=twitter&style=for-the-badge&color=black" alt="pranav_walgude" /></a> </p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pranav0718&show_icons=true&locale=en&layout=compact" alt="pranav0718" /></p>
+<br>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pranav0718&" alt="pranav0718" /></p>
+### 🕵️‍♂️ Current Intel
+- 🎓 Pursuing an **MS in Cybersecurity** at Northeastern University, Boston (Expected Dec 2026).
+- 🛡️ Formerly an **AI Security Intern** at PointGuard AI & Security Intern at Trustle.
+- ⚔️ Currently benchmarking adversarial attacks in my custom **Automated LLM Red-Teaming Sandbox** using Microsoft PyRIT & Ollama.
+- 🛠️ Engineering **ClawShield**, an open-source HTTP/WebSocket security reverse proxy in Go for AI gateways.
+- 📜 **Active Certifications:** CompTIA Security+ ce | ISC2 Certified in Cybersecurity.
+
+<br>
+
+### 💻 Arsenal & Infrastructure
+<p align="left"> 
+  <!-- Python -->
+  <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/> </a> 
+  <!-- Go -->
+  <a href="https://go.dev/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="45" height="45"/> </a> 
+  <!-- Bash -->
+  <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="45" height="45"/> </a>
+  <!-- Docker -->
+  <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="45" height="45"/> </a> 
+  <!-- AWS -->
+  <a href="https://aws.amazon.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="45" height="45"/> </a> 
+  <!-- Linux -->
+  <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/> </a>
+</p>
+
+<br>
+
+### 📡 Telemetry
+<p align="center">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pranav0718&show_icons=true&locale=en&layout=compact&theme=radical" alt="pranav0718_langs" />
+</p>
+<p align="center">
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pranav0718&theme=radical" alt="pranav0718_streak" />
+</p>
+
+<br>
+
+### 🔗 Establish Connection
+<p align="left">
+<a href="https://www.linkedin.com/in/pranav-walgude-75ba761ba" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://twitter.com/pranav_walgude" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a>
+<a href="https://dev.to/pranav0718" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="Dev.to" height="30" width="40" /></a>
+</p>
