@@ -36,15 +36,6 @@
 
 <br>
 
-### 📡 Telemetry
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pranav0718&show_icons=true&locale=en&layout=compact&theme=radical" alt="pranav0718_langs" />
-</p>
-<p align="center">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pranav0718&theme=radical" alt="pranav0718_streak" />
-</p>
-
-<br>
 
 ### 🔗 Establish Connection
 <p align="left">
