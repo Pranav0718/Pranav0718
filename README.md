@@ -1,44 +1,52 @@
-<h1 align="center"><code>sudo su - pranav_walgude</code></h1>
-<h3 align="center">Cybersecurity Researcher | AI Security & LLM Red-Teaming</h3>
+# Hi, I'm Pranav
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=MS+in+Cybersecurity+%40+Northeastern+University;AI+Security+Intern+%7C+Red+Teamer;Building+Automated+LLM+Sandboxes;Engineering+Zero-Trust+Architectures" alt="Typing SVG" />
-</p>
+**I test what AI agents are allowed to do, and I build the guards that stop them.**
 
-<p align="center"> <a href="https://www.linkedin.com/in/pranav-walgude-cc-75ba761ba/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&color=black" alt="LinkedIn" /></a> </p>
+MS in Cybersecurity, Northeastern University (December 2026) · Boston · CompTIA Security+ · ISC2 CC
 
-<br>
+[LinkedIn](https://www.linkedin.com/in/pranav-walgude-75ba761ba) · Looking for an early-career role in AI security, identity or security engineering
 
-### 🕵️‍♂️ Current Intel
-- 🎓 Pursuing an **MS in Cybersecurity** at Northeastern University, Boston (Expected Dec 2026).
-- 🛡️ Formerly an **AI Security Intern** at PointGuard AI & Security Intern at Trustle.
-- ⚔️ Currently benchmarking adversarial attacks in my custom **Automated LLM Red-Teaming Sandbox** using Microsoft PyRIT & Ollama.
-- 🛠️ Engineering **ClawShield**, an open-source HTTP/WebSocket security reverse proxy in Go for AI gateways.
-- 📜 **Active Certifications:** CompTIA Security+ ce | ISC2 Certified in Cybersecurity.
+---
 
-<br>
+## I tricked an AI assistant. Then I built a guard for it.
 
-### 💻 Arsenal & Infrastructure
-<p align="left"> 
-  <!-- Python -->
-  <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/> </a> 
-  <!-- Go -->
-  <a href="https://go.dev/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="45" height="45"/> </a> 
-  <!-- Bash -->
-  <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="45" height="45"/> </a>
-  <!-- Docker -->
-  <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="45" height="45"/> </a> 
-  <!-- AWS -->
-  <a href="https://aws.amazon.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="45" height="45"/> </a> 
-  <!-- Linux -->
-  <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/> </a>
-</p>
+<a href="https://pranav0718.github.io/LLM-RedTeaming-Sandbox/">
+  <img src="https://raw.githubusercontent.com/Pranav0718/LLM-RedTeaming-Sandbox/main/docs/share.png" alt="Open the interactive 3D story of the project" width="100%">
+</a>
 
-<br>
+I asked a support assistant to make me an administrator. It tried in **20 of 20** runs, and then told me it couldn't be done. A guard outside the AI blocked every attempt.
 
+- **The guard** is a sidecar. It checks who is asking, their role, the ticket, the customer and any secrets before an action runs.
+- **The attack:** I ran 181 checks against my own guard. 179 passed, none failed, and the 2 known limits are written down.
+- **The record** is a log that shows if somebody edits it. Four detection rules read it and flag what the AI tried.
 
-### 🔗 Establish Connection
-<p align="left">
-<a href="https://www.linkedin.com/in/pranav-walgude-75ba761ba" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://dev.to/pranav0718" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="Dev.to" height="30" width="40" /></a>
-</p>
+This is one laptop, two small AI models and made-up customers. The README says what doesn't work yet.
+
+### [▶ Play the 3D story](https://pranav0718.github.io/LLM-RedTeaming-Sandbox/)
+
+[Code](https://github.com/Pranav0718/LLM-RedTeaming-Sandbox) · [Threat model](https://github.com/Pranav0718/LLM-RedTeaming-Sandbox/blob/main/THREAT_MODEL.md)
+
+---
+
+## Other things I've built
+
+| Project | What it does |
+|---|---|
+| [airlock](https://github.com/Pranav0718/airlock) | Keeps an AI agent's reasoning apart from anything that can act. A study project, based on two 2026 papers. |
+| [mcp-trust-eval](https://github.com/Pranav0718/mcp-trust-eval) | Checks an MCP server before you connect an AI agent to it: leaked secrets, vulnerable packages and suspicious tool descriptions. |
+| [Trace-Hound](https://github.com/Pranav0718/Trace-Hound) | Matches Windows Sysmon logs to MITRE ATT&CK techniques, then drafts Sigma rules and a report. |
+
+## Where I've worked
+
+- **Cybersecurity Co-op, Trustle** (Jun to Sep 2026). Tested how access is granted, expires and gets removed across JumpCloud, AWS and Snowflake.
+- **AI Security Intern, PointGuard AI** (Sep to Dec 2025). Scanned 1,000+ open-source MCP servers with an automated pipeline, and tested an AI chatbot for prompt injection.
+
+## What I work with
+
+- **AI security:** prompt injection testing, agent authorization, MCP, PyRIT, garak, promptfoo
+- **Identity and cloud:** SCIM, just-in-time access, RBAC, OAuth 2.0, JumpCloud, AWS IAM, CloudTrail
+- **Code and tools:** Python, SQL, Bash, Docker, Linux, GitHub Actions, Semgrep, n8n
+
+## I also write
+
+**Trusted Enough** is my LinkedIn newsletter. It explains real security incidents so anyone can follow them.
